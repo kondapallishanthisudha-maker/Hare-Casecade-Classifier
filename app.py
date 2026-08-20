@@ -3,7 +3,6 @@ import gradio as gr
 
 
 def pencil_sketch(frame):
-
     if frame is None:
         return None
 
@@ -59,7 +58,8 @@ with gr.Blocks() as demo:
     )
 
 
-demo.launch(
-    server_name="0.0.0.0",
-    server_port=7860
-)
+if __name__ == "__main__":
+    demo.launch(
+        server_name="0.0.0.0",
+        server_port=7860
+    )
